@@ -1,0 +1,87 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Мастер воды — частный сантехник</title><link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css?v=9">
+<script src="logo.js?v=2"></script>
+<header><a href="#" class="logo" aria-label="МастерВоды"><img src="icon.svg" width="50">Мастер<span>Воды</span></a>
+<script>
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches && typeof animateLogo === 'function') {
+  const brand = document.querySelector('.logo')
+  const word = brand.querySelector('span')
+  word.dataset.word = word.textContent
+  word.classList.add('water')
+  brand.querySelector('img').outerHTML = logo('header', 50)
+  const draw = animateLogo(brand.querySelector('svg'), 2)
+  draw(0)
+  const start = performance.now() + 350
+  function fillLogo(now) {
+    const time = Math.max(0, (now - start) / 2)
+    draw(time)
+    if (time < 1550) requestAnimationFrame(fillLogo)
+    else brand.classList.add('filled')
+  }
+  requestAnimationFrame(fillLogo)
+}
+</script>
+<span id="geo" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0"/><circle cx="12" cy="10" r="3"/></svg><span id="town"></span></span>
+<nav><a href="#services">Услуги</a><a href="#steps">Как я работаю</a><a href="#works">Фото работ</a></nav><a class="phone call"></a></header>
+<main><section class="hero"><img class="portrait" src="master.webp" alt="Мастер-сантехник">
+<div class="copy"><small><i></i> На связи без выходных</small>
+<h1>Сантехник на дом<br><span>17 видов работ</span><br>одним звонком<span id="place"></span></h1>
+<p>Я Сергей Орлов. Установлю сантехнику, подключу технику или устраню течь. Звоните напрямую, без посредников.</p>
+<div class="actions"><a class="primary call">Позвонить мастеру</a><a href="#services" class="secondary">Все услуги ↓</a></div>
+</div><a class="signature" aria-label="Позвонить мастеру"><span class="ring"></span><div><small><i></i>Я на связи</small><strong>Отвечаю сам</strong>Выезд бесплатно</div></a></section>
+<aside><div><img src="benefits/van.svg" alt="">Бесплатный выезд<small>Осмотр тоже бесплатно</small></div><div><img src="benefits/speed.svg" alt="">Срочный вызов<small>Выезжаю и в выходные</small></div><div><img src="benefits/shield.svg" alt="">Гарантия до 2 лет<small>Работаю по договору</small></div><div><img src="benefits/wallet.svg" alt="">Без предоплаты<small>Расчёт после проверки</small></div></aside><section id="services"><h2>Мои услуги</h2><div id="tabs"></div><div id="grid"></div></section>
+<section id="steps"><h2>Как я работаю</h2><article><div><img src='steps/talk.svg' alt=''><h3>Обсуждаем задачу</h3>Расскажите по телефону, что случилось. Уточню детали и договоримся о времени выезда.</div><div><img src='steps/price.svg' alt=''><h3>Согласуем стоимость</h3>На месте проверю сантехнику, объясню, что нужно заменить, и назову цену работы и материалов.</div><div><img src='steps/check.svg' alt=''><h3>Проверяем результат</h3>После монтажа проверю соединения под напором и покажу, как всё работает. Уберу за собой и оставлю договор с гарантией.</div></article></section>
+<section id="works">
+<h2>Фото моих работ</h2>
+<p>От замены смесителя до разводки труб и монтажа отопления</p>
+<div id="reels"></div>
+<button id="pause" type="button" aria-controls="reels"><span class="reel-control-icon" aria-hidden="true"></span><span class="reel-control-label">Остановить ленту</span></button>
+</section>
+<dialog id="viewer" aria-label="Фото выполненных работ">
+<button id="exitPhoto" aria-label="Закрыть">×</button>
+<button id="prev" aria-label="Предыдущее фото">‹</button>
+<img id="full" alt="Выполненная работа">
+<button id="next" aria-label="Следующее фото">›</button>
+<output id="count"></output></dialog>
+<section id="faq">
+  <h2>Частые вопросы</h2>
+  <div class="faq-grid">
+    <div class="faq-card">
+      <img src="benefits/van.svg" alt="" width="44" height="44">
+      <h3>Сколько стоит выезд?</h3>
+      <p>Выезд, осмотр и консультация бесплатны. Цену согласуем до начала ремонта.</p>
+    </div>
+    <div class="faq-card">
+      <img src="benefits/speed.svg" alt="" width="44" height="44">
+      <h3>Можно вызвать мастера в выходной?</h3>
+      <p>Работаю ежедневно, в том числе в праздники. Если нужна срочная помощь, позвоните, и я скажу, когда смогу приехать.</p>
+    </div>
+    <div class="faq-card">
+      <img src="benefits/shield.svg" alt="" width="44" height="44">
+      <h3>Какая гарантия на работу?</h3>
+      <p>Даю гарантию до двух лет. Срок для вашей задачи укажу в договоре.</p>
+    </div>
+    <div class="faq-card">
+      <img src="steps/talk.svg" alt="" width="44" height="44">
+      <h3>Можно узнать цену по телефону?</h3>
+      <p>Подскажу ориентир по описанию задачи. Точную сумму назову после осмотра, до начала ремонта.</p>
+    </div>
+    <div class="faq-card">
+      <img src="steps/check.svg" alt="" width="44" height="44">
+      <h3>Что подготовить к приезду мастера?</h3>
+      <p>Освободите доступ к месту ремонта и запорным кранам. Для установки техники подготовьте инструкцию и комплект подключения.</p>
+    </div>
+    <div class="faq-card">
+      <img src="steps/price.svg" alt="" width="44" height="44">
+      <h3>Нужно ли заранее покупать материалы?</h3>
+      <p>Если сомневаетесь в размерах или типе креплений, дождитесь осмотра. Составим список того, что понадобится.</p>
+    </div>
+  </div>
+</section>
+<footer><h2>Обсудим вашу задачу?</h2><a class="primary call"></a></footer></main>
+<script src="cities.js"></script><script src="main.js?v=2"></script><script src="photos.js"></script><script src="gallery.js?v=2"></script></html>
+
+
+
+
+
+

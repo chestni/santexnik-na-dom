@@ -1,0 +1,13 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<defs><linearGradient id="blue" x2=".55" y2="1"><stop offset="0" stop-color="#b8faff"/><stop offset="0.3333333333333333" stop-color="#38baff"/><stop offset="0.6666666666666666" stop-color="#1274ee"/><stop offset="1" stop-color="#194ac1"/></linearGradient>
+<linearGradient id="deep" x2=".55" y2="1"><stop offset="0" stop-color="#398ff5"/><stop offset="0.5" stop-color="#0752c7"/><stop offset="1" stop-color="#082d80"/></linearGradient>
+<linearGradient id="ice" x2=".55" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="0.5" stop-color="#eafaff"/><stop offset="1" stop-color="#a2d4fb"/></linearGradient>
+<linearGradient id="navy" x2=".55" y2="1"><stop offset="0" stop-color="#5475a0"/><stop offset="0.5" stop-color="#183460"/><stop offset="1" stop-color="#081a42"/></linearGradient>
+<linearGradient id="gold" x2=".55" y2="1"><stop offset="0" stop-color="#fff8ad"/><stop offset="0.5" stop-color="#ffcc44"/><stop offset="1" stop-color="#f48a12"/></linearGradient><filter id="blur" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="3"/></filter></defs>
+<ellipse cx="51" cy="89" rx="33" ry="5" fill="#175ea6" opacity=".24" filter="url(#blur)"/>
+<path fill="url(#deep)" d="M45 8L90 22Q95 74 53 92L44 90Z"/>
+<path fill="url(#blue)" stroke="#97e8ff" stroke-width="1.5" d="M46 8Q62 18 82 22Q88 71 46 90Q6 72 11 22Q31 18 46 8Z"/>
+<path fill="url(#deep)" stroke="#8bdcff" stroke-width="2" d="M46 18Q63 27 74 28Q76 63 46 80Q17 66 19 28Q30 26 46 18Z"/>
+<path d="M46 20V78Q19 63 20 29Z" fill="#61d6ff" opacity=".35"/>
+<path d="M32 50L43 61L63 37" stroke="#003d96" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M31 47L42 58L62 34" stroke="white" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
