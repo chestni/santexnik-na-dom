@@ -1,0 +1,213 @@
+1:"$Sreact.fragment"
+2:T7f02,<main>
+<div class="mx-auto w-full max-w-[1120px] px-4 py-6 md:py-10">
+<section id="top" class="grid scroll-mt-24 items-center gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:gap-12">
+<div data-initial class="mv-hero">
+      <img class="mv-portrait" src="/images/mastervody/master.webp" alt="Мастер-сантехник Сергей Орлов" fetchpriority="high">
+      <div class="mv-copy">
+        <span class="mv-status">На связи без выходных</span>
+        <h1>Сантехник на дом<br><span>17 видов работ</span><br>одним звонком</h1>
+        <p>Я Сергей Орлов. Установлю сантехнику, подключу технику или устраню течь. Звоните напрямую, без посредников.</p>
+        <div class="mv-actions">
+          <a href="tel:+79016206458"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 4q0-2 5-1l2 5-2 3 5 5 3-2 5 2q1 6-3 5Q5 18 3 4Z"/></svg> Позвонить мастеру</a>
+          <a href="#tasks">Все услуги ↓</a>
+        </div>
+      </div>
+      <a class="mv-signature" href="tel:+79016206458" aria-label="Позвонить мастеру">
+        <span class="mv-ring"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 4q0-2 5-1l2 5-2 3 5 5 3-2 5 2q1 6-3 5Q5 18 3 4Z"/></svg></span>
+        <span><span class="mv-status">Я на связи</span><strong>Отвечаю сам</strong>Выезд бесплатно</span>
+      </a>
+    </div>
+    <ul data-initial class="mv-benefits" aria-label="Преимущества">
+      <li><span class="mv-reason-icon mv-benefit-van" aria-hidden="true"></span><span>Бесплатный выезд<small>Осмотр тоже бесплатно</small></span></li>
+      <li><span class="mv-reason-icon mv-reason-urgent" aria-hidden="true"></span><span>Срочный вызов<small>Выезжаю и в выходные</small></span></li>
+      <li><span class="mv-reason-icon mv-reason-guarantee" aria-hidden="true"></span><span>Гарантия до 2 лет<small>Работаю по договору</small></span></li>
+      <li><span class="mv-reason-icon mv-benefit-wallet" aria-hidden="true"></span><span>Без предоплаты<small>Расчёт после проверки</small></span></li>
+    </ul>
+</section></div>
+<div class="mx-auto w-full max-w-[1120px] px-4 space-y-12 pt-12 md:space-y-16 md:pt-16">
+<section id="tasks" class="scroll-mt-24">
+<div data-initial class="mv-service-content">
+      <h2>Мои услуги</h2>
+      <div class="initial-filters" role="group" aria-label="Категории услуг"><button type="button" aria-pressed="true">Все услуги</button><button type="button" aria-pressed="false">Ванная и туалет</button><button type="button" aria-pressed="false">Кухня и техника</button><button type="button" aria-pressed="false">Трубы и отопление</button></div>
+      <div class="initial-service-grid">
+      <div class="mv-service-card">
+        <h3><img src="/images/mastervody/services/toilet.webp" width="68" height="68" alt="">Унитазы</h3>
+        <ul><li>Установка унитаза</li><li>Замена унитаза</li><li>Ремонт и демонтаж</li></ul>
+      </div>
+    
+      <div class="mv-service-card">
+        <h3><img src="/images/mastervody/services/bath.webp" width="68" height="68" alt="">Ванны</h3>
+        <ul><li>Установка ванны</li><li>Монтаж экрана под ванну</li><li>Демонтаж чугунной ванны</li></ul>
+      </div>
+    
+      <div class="mv-service-card">
+        <h3><img src="/images/mastervody/services/shower.webp" width="68" height="68" alt="">Душевые кабины</h3>
+        <ul><li>Установка душевой кабины</li><li>Сборка кабины</li><li>Замена кабины</li></ul>
+      </div>
+    
+      <div class="mv-service-card">
+        <h3><img src="/images/mastervody/services/shower-rack.webp" width="68" height="68" alt="">Душевые стойки</h3>
+        <ul><li>Установка стойки</li><li>Монтаж тропического душа</li><li>Ремонт стойки</li></ul>
+      </div>
+    
+      <div class="mv-service-card">
+        <h3><img src="/images/mastervody/services/hygienic-shower.webp" width="68" height="68" alt="">Гигиенический душ</h3>
+        <ul><li>Установка душа</li><li>Замена душа</li><li>Ремонт душа</li></ul>
+      </div>
+    
+      <div class="mv-service-card">
+        <h3><img src="/images/mastervody/services/sink.webp" width="68" height="68" alt="">Раковины</h3>
+        <ul><li>Установка раковины</li><li>Замена раковины</li><li>Врезка в столешницу</li></ul>
+      </div>
+    
+      <div class="mv-service-card">
+        <h3><img src="/images/mastervody/services/mixer.webp" width="68" height="68" alt="">Смесители</h3>
+        <ul><li>Установка смесителя</li><li>Замена смесителя</li><li>Ремонт смесителя</li></ul>
+      </div>
+    
+      <div class="mv-service-card">
+        <h3><img src="/images/mastervody/services/kitchen-sink.webp" width="68" height="68" alt="">Кухонные мойки</h3>
+        <ul><li>Установка мойки</li><li>Замена мойки</li><li>Врезка в столешницу</li></ul>
+      </div>
+    
+      <div class="mv-service-card">
+        <h3><img src="/images/mastervody/services/washer.webp" width="68" height="68" alt="">Стиральные машины</h3>
+        <ul><li>Установка машины</li><li>Подключение машины</li><li>Установка сушильной машины</li></ul>
+      </div>
+    
+      <div class="mv-service-card">
+        <h3><img src="/images/mastervody/services/dishwasher.webp" width="68" height="68" alt="">Посудомоечные машины</h3>
+        <ul><li>Установка машины</li><li>Подключение машины</li><li>Демонтаж машины</li></ul>
+      </div>
+    
+      <div class="mv-service-card">
+        <h3><img src="/images/mastervody/services/water-heater.webp" width="68" height="68" alt="">Водонагреватели</h3>
+        <ul><li>Установка водонагревателя</li><li>Подключение бойлера</li><li>Демонтаж водонагревателя</li></ul>
+      </div>
+    
+      <div class="mv-service-card">
+        <h3><img src="/images/mastervody/services/filter.webp" width="68" height="68" alt="">Фильтры для воды</h3>
+        <ul><li>Установка фильтра под мойку</li><li>Замена фильтров</li><li>Ремонт фильтра</li></ul>
+      </div>
+    
+      <div class="mv-service-card">
+        <h3><img src="/images/mastervody/services/pipes.webp" width="68" height="68" alt="">Трубы</h3>
+        <ul><li>Разводка труб</li><li>Замена труб водоснабжения</li><li>Замена труб отопления</li></ul>
+      </div>
+    
+      <div class="mv-service-card">
+        <h3><img src="/images/mastervody/services/pipe-pressing.webp" width="68" height="68" alt="">Опрессовка</h3>
+        <ul><li>Опрессовка отопления</li><li>Опрессовка водоснабжения</li><li>Опрессовка тёплого пола</li></ul>
+      </div>
+    
+      <div class="mv-service-card">
+        <h3><img src="/images/mastervody/services/leaks.webp" width="68" height="68" alt="">Протечки</h3>
+        <ul><li>Устранение течи трубы</li><li>Ремонт течи батареи и унитаза</li><li>Устранение течи тёплого пола</li></ul>
+      </div>
+    
+      <div class="mv-service-card">
+        <h3><img src="/images/mastervody/services/radiator.webp" width="68" height="68" alt="">Радиаторы отопления</h3>
+        <ul><li>Установка радиаторов</li><li>Замена радиаторов</li><li>Ремонт и демонтаж</li></ul>
+      </div>
+    
+      <div class="mv-service-card">
+        <h3><img src="/images/mastervody/services/heated-floor.webp" width="68" height="68" alt="">Тёплый пол</h3>
+        <ul><li>Монтаж водяного пола</li><li>Электрический тёплый пол</li><li>Инфракрасный тёплый пол</li></ul>
+      </div>
+    
+        <details class="mv-service-card mv-service-call">
+          <summary>
+            <img class="mv-handset" src="/images/mastervody/handset.webp" alt="" width="90" height="90">
+            <span class="mv-call-title">Не нашли свою услугу?</span>
+            <span class="mv-call-copy">Расскажите, что случилось. Подскажу, как решить проблему.</span>
+            <span class="mv-call-action">Показать номер <span aria-hidden="true">→</span></span>
+            <span class="mv-close-number">Скрыть номер</span>
+          </summary>
+          <a class="mv-call-number" href="tel:+79016206458">+7 (901) 620-64-58 <span aria-hidden="true">↗</span></a>
+        </details>
+      </div>
+    </div>
+</section>
+<section data-initial class="mv-before-photos mv-reasons" id="initial-why-plumber">
+      <h2>Почему выбирают частного сантехника</h2>
+      <ul>
+        <li><span class="mv-reason-icon mv-reason-direct" aria-hidden="true"></span><h3>Без посредников</h3><p>Звоните мне напрямую. Никаких диспетчеров и наценки фирмы.</p></li>
+        <li><span class="mv-reason-icon mv-reason-urgent" aria-hidden="true"></span><h3>Срочный выезд</h3><p>Приеду в течение часа. Девять работ из десяти делаю в день заказа.</p></li>
+        <li><span class="mv-reason-icon mv-reason-guarantee" aria-hidden="true"></span><h3>Гарантия до 2 лет</h3><p>Заключаю договор и отвечаю за работу, а не только за детали.</p></li>
+        <li><span class="mv-reason-icon mv-reason-calendar" aria-hidden="true"></span><h3>Без выходных</h3><p>Работаю каждый день, в выходные и праздники тоже.</p></li>
+      </ul>
+    </section>
+    <section data-initial class="mv-before-photos mv-call-steps" data-anchor="how-to-call">
+      <h2>Как вызвать сантехника на дом</h2>
+      <ol>
+        <li><h3>Звоните</h3><p>Расскажите, что случилось или что нужно установить. Назову примерную цену сразу.</p></li>
+        <li><h3>Приезжаю</h3><p>В удобное время или срочно. Осмотрю и назову точную стоимость до начала работ.</p></li>
+        <li><h3>Делаю</h3><p>Работаю аккуратно, со своим инструментом. Убираю за собой.</p></li>
+        <li><h3>Оплата после</h3><p>Проверяем вместе, вы платите. Оставляю договор и гарантию.</p></li>
+      </ol>
+    </section>
+<section id="works" class="scroll-mt-24">
+<div data-initial class="mv-gallery">
+<h2>Фото моих работ</h2>
+<p>От замены смесителя до разводки труб и монтажа отопления</p>
+<div id="initial-reels"><div><div><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/sinks/sink-04-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/dishwashers-repair/dishwasher-07-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/baths/bath-05-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/leaks/leaks-03-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/showers/shower-01-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/water-heater-repair/water-heater-repair-01-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/toilets/toilet-08-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/work-04-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/pipes/pipes-02-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/toilets/toilet-03-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/kitchen-sink/kitchen-sink-06-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/washers/washer-03-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/dishwashers/dishwasher-05-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/shower-rack/shower-rack-07-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/work-09-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/leak-protection/leak-protection-04-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/shower-rack/shower-rack-06-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/mixers/mixer-02-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/heated-floor/heated-floor-04-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/water-heater-install/water-heater-install-05-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/kitchen-sink/kitchen-sink-04-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/dishwashers/dishwasher-06-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/radiators/radiator-06-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/dishwashers-repair/dishwasher-04-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/washers/washer-08-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/water-meters/water-meters-07-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/work-08-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/heated-floor/heated-floor-06-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/dishwashers-repair/dishwasher-06-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/leaks/leaks-04-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/toilets/toilet-07-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/washers-repair/washer-03-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/sinks/sink-04-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/dishwashers-repair/dishwasher-07-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/baths/bath-05-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/leaks/leaks-03-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/showers/shower-01-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/water-heater-repair/water-heater-repair-01-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/toilets/toilet-08-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/work-04-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/pipes/pipes-02-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/toilets/toilet-03-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/kitchen-sink/kitchen-sink-06-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/washers/washer-03-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/dishwashers/dishwasher-05-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/shower-rack/shower-rack-07-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/work-09-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/leak-protection/leak-protection-04-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/shower-rack/shower-rack-06-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/mixers/mixer-02-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/heated-floor/heated-floor-04-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/water-heater-install/water-heater-install-05-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/kitchen-sink/kitchen-sink-04-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/dishwashers/dishwasher-06-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/radiators/radiator-06-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/dishwashers-repair/dishwasher-04-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/washers/washer-08-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/water-meters/water-meters-07-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/work-08-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/heated-floor/heated-floor-06-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/dishwashers-repair/dishwasher-06-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/leaks/leaks-04-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/toilets/toilet-07-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/washers-repair/washer-03-thumb.webp"></button></div></div><div><div><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/shower-rack/shower-rack-02-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/mixers/mixer-03-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/water-heater-install/water-heater-install-06-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/mixers/mixer-01-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/water-heater-repair/water-heater-repair-05-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/water-meters/water-meters-06-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/showers/shower-05-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/water-heater-install/water-heater-install-07-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/showers/shower-07-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/hygienic-shower/hygienic-shower-05-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/radiators/radiator-02-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/heated-floor/heated-floor-01-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/leak-protection/leak-protection-06-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/washers-repair/washer-02-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/sinks/sink-01-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/washers-repair/washer-07-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/pipes/pipes-05-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/leak-protection/leak-protection-07-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/baths/bath-01-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/water-meters/water-meters-01-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/radiators/radiator-05-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/sinks/sink-05-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/washers/washer-07-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/leaks/leaks-06-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/hygienic-shower/hygienic-shower-03-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/dishwashers/dishwasher-02-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/pipes/pipes-01-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/baths/bath-08-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/hygienic-shower/hygienic-shower-02-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/water-heater-repair/water-heater-repair-04-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/kitchen-sink/kitchen-sink-02-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/shower-rack/shower-rack-02-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/mixers/mixer-03-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/water-heater-install/water-heater-install-06-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/mixers/mixer-01-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/water-heater-repair/water-heater-repair-05-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/water-meters/water-meters-06-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/showers/shower-05-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/water-heater-install/water-heater-install-07-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/showers/shower-07-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/hygienic-shower/hygienic-shower-05-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/radiators/radiator-02-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/heated-floor/heated-floor-01-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/leak-protection/leak-protection-06-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/washers-repair/washer-02-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/sinks/sink-01-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/washers-repair/washer-07-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/pipes/pipes-05-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/leak-protection/leak-protection-07-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/baths/bath-01-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/water-meters/water-meters-01-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/radiators/radiator-05-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/sinks/sink-05-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/washers/washer-07-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/leaks/leaks-06-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/hygienic-shower/hygienic-shower-03-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/dishwashers/dishwasher-02-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/pipes/pipes-01-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/baths/bath-08-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/hygienic-shower/hygienic-shower-02-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/water-heater-repair/water-heater-repair-04-thumb.webp"></button><button type="button"><img loading="lazy" alt="" src="/images/mastervody/works/kitchen-sink/kitchen-sink-02-thumb.webp"></button></div></div></div>
+<button id="initial-pause" type="button" aria-controls="initial-reels"><span class="reel-control-icon" aria-hidden="true"></span><span class="reel-control-label">Остановить ленту</span></button>
+
+</div>
+</section>
+<section class="scroll-mt-24">
+<div data-initial class="mv-faq" data-anchor="plumber-faq">
+      <h2>Частые вопросы о вызове сантехника</h2>
+      <div data-initial class="mv-faq-list">
+        <details>
+          <summary>Сколько стоит вызов сантехника на дом?</summary>
+          <p>Выезд и осмотр бесплатные. Цену работы назову по телефону по фото или описанию и зафиксирую её до начала. Платите после того, как всё проверим вместе.</p>
+        </details>
+        <details>
+          <summary>Как быстро приедет мастер-сантехник?</summary>
+          <p>Если нужен срочный сантехник, приеду за 45 минут. Работаю каждый день, в выходные и праздники тоже. Девять работ из десяти делаю в день заказа.</p>
+        </details>
+        <details>
+          <summary>Чем частный сантехник лучше фирмы?</summary>
+          <p>Вы звоните мастеру напрямую, без диспетчеров и наценки посредника. Кто приехал, тот и отвечает за работу по договору.</p>
+        </details>
+        <details>
+          <summary>Какие сантехнические работы вы выполняете?</summary>
+          <p>Устанавливаю и меняю унитазы, ванны, душевые кабины и стойки, раковины, мойки и смесители. Подключаю стиральные и посудомоечные машины, водонагреватели и фильтры. Развожу и опрессовываю трубы, меняю радиаторы, монтирую тёплый пол, устраняю протечки.</p>
+        </details>
+        <details>
+          <summary>Есть гарантия на работу?</summary>
+          <p>Да. Заключаю договор и выдаю гарантийный талон: гарантия до 2 лет на все работы.</p>
+        </details>
+      </div>
+    </div>
+</section>
+<a href="tel:+79016206458" class="group/button mx-auto inline-flex h-12 w-full max-w-sm shrink-0 items-center justify-center rounded-lg border border-transparent bg-primary px-6 text-base font-semibold text-primary-foreground whitespace-nowrap transition-all outline-none select-none hover:bg-primary/80 focus-visible:ring-3 focus-visible:ring-ring/50 active:translate-y-px">Вызвать мастера</a>
+</div></main>
+<footer class="mt-16 bg-soft pb-24 lg:pb-0"><div class="mx-auto flex max-w-[1120px] justify-end px-4 py-8 text-sm"><a href="tel:+79016206458" class="font-medium whitespace-nowrap text-navy hover:text-brand-ink"><span class="whitespace-nowrap">+7 (901) 620-64-58</span></a></div></footer>
+<div data-call-bar="true" class="fixed inset-x-0 bottom-0 z-40 border-t border-border/60 bg-background/95 p-3 backdrop-blur lg:hidden"><a href="tel:+79016206458" class="group/button inline-flex shrink-0 items-center justify-center border border-transparent bg-clip-padding whitespace-nowrap transition-all outline-none select-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 active:not-aria-[haspopup]:translate-y-px disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-3 aria-invalid:ring-destructive/20 dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 bg-primary text-primary-foreground hover:bg-primary/80 gap-2.5 rounded-lg px-6 [&amp;_svg:not([class*='size-'])]:size-5 h-12 w-full text-[17px] font-bold"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>Позвонить <span class="whitespace-nowrap">+7 901 620-64-58</span></a></div>6:X
+0:{"buildId":"wWqMQK9FR78UsXJ_nh9HH","data":[{"rsc":["$","$1","c",{"children":[[["$","header",null,{"data-initial":"","className":"mv-first-screen","dangerouslySetInnerHTML":{"__html":"\r\n      <a class=\"mv-logo\" href=\"#top\" aria-label=\"МастерВоды\">\r\n        <img src=\"/images/mastervody/icon.svg\" alt=\"\">Мастер<span>Воды</span>\r\n      </a>\r\n      <nav aria-label=\"Разделы сайта\">\r\n        <a href=\"#tasks\">Услуги</a>\r\n        <a href=\"#how-to-call\">Как вызвать мастера</a>\r\n        <a href=\"#works\">Фото работ</a>\r\n      </nav>\r\n      <a class=\"mv-phone\" href=\"tel:+79016206458\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M3 4q0-2 5-1l2 5-2 3 5 5 3-2 5 2q1 6-3 5Q5 18 3 4Z\"/></svg> +7 (901) 620-64-58</a>\r\n    "}}],["$","div",null,{"style":{"display":"contents"},"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"],null,"$L4"]}],"isPartial":"$@5","staleTime":"$6","varyParams":null},{"rsc":"$L7","isPartial":"$@8","staleTime":"$6","varyParams":null},{"rsc":"$L9","isPartial":"$@a","staleTime":"$6","varyParams":null}],"isUpgradeableISRFallback":false,"a":"$@b","rootVaryParams":null,"needsRuntimeRequest":"$@c"}
+d:I[2593,["974","static/chunks/app/page-f07d44e598688fcd.js"],""]
+e:I[484,[],"OutletBoundary"]
+f:"$Sreact.suspense"
+11:I[484,[],"ViewportBoundary"]
+12:I[484,[],"MetadataBoundary"]
+13:I[178,["177","static/chunks/app/layout-8898410b0fc00471.js"],"default"]
+14:I[7121,[],""]
+15:I[4581,[],""]
+:HL["/_next/static/css/74b3c6bd7392dc57.css","style"]
+:HL["/base.css","style"]
+:HL["/images/mastervody/first-screen.css?v=19","style"]
+3:["$","$Ld",null,{"type":"module","src":"/images/mastervody/first-screen.js?v=19","strategy":"afterInteractive"}]
+4:["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]
+7:["$","$1","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#123c73"}]]}],["$","div",null,{"hidden":true,"children":["$","$L12",null,{"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Сантехник на дом — МастерВоды"}],["$","meta","1",{"name":"description","content":"Сергей Орлов, частный сантехник. Установка сантехники, подключение техники, устранение течей. Бесплатный выезд и осмотр."}],["$","link","2",{"rel":"canonical","href":"https://santexnik-na-dom.ru/"}]]}]}]}],null]}]
+9:["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/74b3c6bd7392dc57.css","precedence":"next"}]],["$","html",null,{"lang":"ru","data-scroll-behavior":"smooth","className":"h-full antialiased","children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","href":"/favicon.ico","sizes":"32x32"}],["$","link",null,{"rel":"icon","href":"/icon.svg","type":"image/svg+xml","sizes":"any"}],["$","link",null,{"rel":"apple-touch-icon","href":"/ad-icon.png"}],["$","link",null,{"rel":"stylesheet","href":"/base.css"}],["$","link",null,{"rel":"stylesheet","href":"/images/mastervody/first-screen.css?v=19"}]]}],["$","body",null,{"className":"min-h-full flex flex-col","children":[["$","$L13",null,{}],["$","$L14",null,{"parallelRouterKey":"children","template":["$","$L15",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}]]}]]}]
+10:null
+c:true
+6:300
+6:C
+b:0
+8:"$undefined"
+a:"$undefined"
+5:"$undefined"
