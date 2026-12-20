@@ -1,0 +1,1 @@
+#place:empty,#town:empty{display:none}#town{color:#0964ed;font-size:15px}#place{display:block;font-size:.62em;margin-top:.32em;letter-spacing:-.03em}@media (max-width:1170px){.mv-first-screen:has(#town:not(:empty)){flex-wrap:wrap;padding-block:12px;row-gap:6px}#town{order:3;width:100%;font-size:14px}}
