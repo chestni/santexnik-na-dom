@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vskrytie-dverey24.ru/sitemap.xml
+Sitemap: https://santexnik-na-dom.ru/sitemap.xml
