@@ -1,4 +1,3 @@
-:HL["/_next/static/css/74b3c6bd7392dc57.css","style"]
 :HL["/base.css","style"]
-:HL["/images/mastervody/first-screen.css?v=19","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"vPXG3tJ338prkWohEXh0v"}
+:HL["/images/mastervody/first-screen.css?v=21","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"n5Ev60vwYZhrlCwY8MPDn"}

@@ -1,1 +1,0 @@
-body:has(>header.mv-first-screen:not([data-initial])) [data-initial]{display:none!important}
