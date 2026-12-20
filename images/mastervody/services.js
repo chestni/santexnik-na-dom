@@ -58,7 +58,7 @@ export function mountServices() {
             <span class="mv-call-action">Показать номер <span aria-hidden="true">→</span></span>
             <span class="mv-close-number">Скрыть номер</span>
           </summary>
-          <a class="mv-call-number" href="tel:+79016206458">+7 (901) 620-64-58 <span aria-hidden="true">↗</span></a>
+          <a class="mv-call-number" href="tel:+79019802510">+7 (901) 980-25-10 <span aria-hidden="true">↗</span></a>
         </details>
       `);
     }

@@ -1,5 +1,5 @@
 import { mountGallery } from './gallery.js';
-import { mountServices } from './services.js?v=5';
+import { mountServices } from './services.js?v=6';
 import { logo, animateLogo } from './logo.js';
 
 (function mountFirstScreen() {
@@ -11,7 +11,7 @@ import { logo, animateLogo } from './logo.js';
     return;
   }
 
-  const phone = 'tel:+79016206458';
+  const phone = 'tel:+79019802510';
   const phoneIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 4q0-2 5-1l2 5-2 3 5 5 3-2 5 2q1 6-3 5Q5 18 3 4Z"/></svg>';
 
   header.insertAdjacentHTML('beforebegin', `
@@ -24,7 +24,7 @@ import { logo, animateLogo } from './logo.js';
         <a href="#how-to-call">Как вызвать мастера</a>
         <a href="#works">Фото работ</a>
       </nav>
-      <a class="mv-phone" href="${phone}">${phoneIcon} +7 (901) 620-64-58</a>
+      <a class="mv-phone" href="${phone}">${phoneIcon} +7 (901) 980-25-10</a>
     </header>
   `);
 
